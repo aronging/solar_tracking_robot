@@ -84,7 +84,7 @@ lamp_reacquire_drop_frac = 0.05   # spec said 0.10, but a 25 deg lamp move only 
 
 [track]
 tick_s = 1.0
-predict_update_s = 60
+predict_update_s = 10
 scan_interval_s = 720
 scan_guard_s = 120
 limit_replan_s = 300
